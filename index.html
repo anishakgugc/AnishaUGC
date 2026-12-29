@@ -44,6 +44,8 @@
   .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
   .sub{font-size:clamp(16px,1.5vw,18px);color:var(--ink-2);margin-bottom:32px;line-height:1.6;max-width:520px}
   .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+  .also{margin-top:20px;font-size:15px;color:var(--ink-2);text-wrap:balance}
+  .also a{font-weight:700;color:var(--ink)}
   .photo-wrap{position:relative}
   .photo{aspect-ratio:4/5;border-radius:32px;background:var(--coral-soft);border:2px dashed var(--peach);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#B5502F;font-size:14px;text-align:center;padding:20px}
   .photo svg{width:44px;height:44px;opacity:.7}
@@ -78,7 +80,7 @@
   .about .wrap>*,.travel{min-width:0}
   .shots{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin:6px 0 4px}
   .shots figure{flex:0 0 236px;scroll-snap-align:start;margin:0}
-  .shots img{display:block;width:100%;height:auto;aspect-ratio:777/1000;object-fit:contain;object-position:top;border-radius:14px;border:1px solid var(--line);background:#fff}
+  .shots img{display:block;width:100%;height:auto;aspect-ratio:983/1052;object-fit:contain;object-position:top;border-radius:14px;border:1px solid var(--line);background:#fff}
   .shots figcaption{font-size:14px;font-weight:700;margin-top:8px;color:var(--ink)}
   .about .travel .vnote{font-size:13px;margin-bottom:14px}
 
@@ -191,13 +193,14 @@
         <a href="#contact" class="btn">Work with me →</a>
         <a href="#work" class="btn ghost">See my work</a>
       </div>
+      <p class="also">Also behind <a href="https://www.instagram.com/anishavibes_/" target="_blank" rel="noopener">Anisha Vibes</a>, my travel page with 675K to 1.1M views in 30 days.</p>
     </div>
     <div class="photo-wrap">
       <!-- Main photo: save it as photos/main.jpg and it appears here -->
       <div class="photo">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
         Your photo goes here<br><small>(portrait, 4:5, natural light)</small>
-        <img src="photos/main.jpg" alt="Anisha KG" onerror="this.remove()">
+        <img src="photos/main.jpg" alt="Anisha KG">
       </div>
       <div class="float f2"><span class="ic">💬</span>Tech, in plain words</div>
     </div>
@@ -222,10 +225,10 @@
       <article class="reel"><div class="media c-fin"><div class="mid"><div class="play">▶</div>Video coming soon</div><video src="videos/skydo.mp4#t=0.1" poster="videos/skydo.jpg" controls playsinline preload="metadata" aria-label="Skydo spec ad" onerror="if(this.error&&!this.videoWidth)this.remove()"></video></div><h3>Skydo</h3><span class="cat">Fintech · Spec ad</span><p>Cross-border payments for freelancers.</p><p class="fmt">Problem–solution ad</p></article>
       <article class="reel"><div class="media c-voice"><div class="mid"><div class="play">▶</div>Video coming soon</div><video src="videos/osmo.mp4#t=0.1" poster="videos/osmo.jpg" controls playsinline preload="metadata" aria-label="DJI Osmo Pocket 4 unboxing" onerror="if(this.error&&!this.videoWidth)this.remove()"></video></div><h3>DJI Osmo Pocket 4</h3><span class="cat">Consumer tech · Unboxing</span><p>First look at a pocket camera for travel content.</p><p class="fmt">Unboxing and first impressions</p></article>
       <article class="reel"><div class="media c-ai"><div class="mid"><div class="play">▶</div>Video coming soon</div><video src="videos/fireflies.mp4#t=0.1" poster="videos/fireflies.jpg" controls playsinline preload="metadata" aria-label="Fireflies.ai spec ad" onerror="if(this.error&&!this.videoWidth)this.remove()"></video></div><h3>Fireflies.ai</h3><span class="cat">AI · Spec ad</span><p>Three privacy checks before giving an AI email assistant access to my inbox.</p><p class="fmt">Explainer with screen walkthrough</p></article>
-      <article class="reel"><div class="media c-travel"><div class="mid"><div class="play">▶</div>Video coming soon</div><video src="videos/saily.mp4#t=0.1" poster="videos/saily.jpg" controls playsinline preload="metadata" aria-label="Saily spec ad" onerror="if(this.error&&!this.videoWidth)this.remove()"></video></div><h3>Saily</h3><span class="cat">Travel tech · Spec ad</span><p>What to check before buying a Europe eSIM for Switzerland.</p><p class="fmt">Travel tip with screen walkthrough</p></article>
+      <article class="reel"><div class="media c-travel"><div class="mid"><div class="play">▶</div>Video coming soon</div><video src="videos/saily.mp4#t=0.1" poster="videos/saily.jpg" controls playsinline preload="metadata" aria-label="Saily partnership video" onerror="if(this.error&&!this.videoWidth)this.remove()"></video></div><h3>Saily</h3><span class="cat">Travel tech · Partnership</span><p>What to check before buying a Europe eSIM for Switzerland.</p><p class="fmt">Travel tip with screen walkthrough</p></article>
       <article class="reel"><div class="media c-saas"><div class="mid"><div class="play">▶</div>Video coming soon</div><video src="videos/enhancv.mp4#t=0.1" poster="videos/enhancv.jpg" controls playsinline preload="metadata" aria-label="Enhancv spec ad" onerror="if(this.error&&!this.videoWidth)this.remove()"></video></div><h3>Enhancv</h3><span class="cat">SaaS · Spec ad</span><p>Why generic resumes get skipped, and how to tailor one.</p><p class="fmt">Relatable skit</p></article>
     </div>
-    <p class="note">Spec ads are self-made samples that show my style. Not sponsored by, or affiliated with, these brands.</p>
+    <p class="note">The Saily video was made in partnership with Saily. Videos marked “Spec ad” are self-made samples that show my style, not sponsored by or affiliated with those brands.</p>
   </div>
 </section>
 
@@ -266,7 +269,7 @@
     <div class="photo reveal">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="12" cy="12" r="3.2"/><path d="M8 5l1.5-2h5L16 5"/></svg>
       Casual photo or behind-the-scenes shot
-      <img src="photos/about.jpg" alt="Anisha KG" loading="lazy" onerror="this.remove()">
+      <img src="photos/about.jpg" alt="Anisha KG">
     </div>
     <div>
       <span class="eyebrow reveal">About</span>
@@ -278,9 +281,9 @@
         <h3>Also behind Anisha Vibes</h3>
         <p>I create travel videos, destination guides and practical travel tips.</p>
         <div class="shots" tabindex="0" role="group" aria-label="Instagram insights from three travel reels">
-          <figure><img src="photos/reela.jpg" alt="Instagram reel insights: 2,621,111 views and 4.9K saves" loading="lazy" width="976" height="1190"><figcaption>2.6M views</figcaption></figure>
-          <figure><img src="photos/reelb.jpg" alt="Instagram reel insights: 953,161 views and 1.9K saves" loading="lazy" width="983" height="1265"><figcaption>953K views</figcaption></figure>
-          <figure><img src="photos/reelc.jpg" alt="Instagram reel insights: 345,223 views and 1.2K saves" loading="lazy" width="973" height="1062"><figcaption>345K views</figcaption></figure>
+          <figure><img src="photos/reela.jpg" alt="Instagram reel insights: 2,621,111 views and 4.9K saves" width="976" height="976"><figcaption>2.6M views</figcaption></figure>
+          <figure><img src="photos/reelb.jpg" alt="Instagram reel insights: 953,161 views and 1.9K saves" width="983" height="1052"><figcaption>953K views</figcaption></figure>
+          <figure><img src="photos/reelc.jpg" alt="Instagram reel insights: 345,223 views and 1.2K saves" width="973" height="851"><figcaption>345K views</figcaption></figure>
         </div>
         <p class="vnote">Insights from three of my travel reels. Swipe to see all three.</p>
         <div class="travel-links">
